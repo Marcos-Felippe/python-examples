@@ -1,0 +1,31 @@
+### Listar todos os itens
+GET http://127.0.0.1:5000/items
+Content-Type: application/json
+
+
+### Buscar item por ID
+GET http://127.0.0.1:5000/items/1
+Content-Type: application/json
+
+
+### Criar item
+POST http://127.0.0.1:5000/items
+Content-Type: application/json
+
+{
+    "nome": "Novo Item"
+}
+
+
+### Atualizar item
+PUT http://127.0.0.1:5000/items/1
+Content-Type: application/json
+
+{
+    "nome": "Item Atualizado"
+}
+
+
+### Deletar item
+DELETE http://127.0.0.1:5000/items/1
+Content-Type: application/json
